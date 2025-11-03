@@ -1,0 +1,98 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Coat Fitting for Dogs",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom coat fitting and warm outfit options to keep your dog comfortable and stylish during winter walks.",
+    "image": "https://s3.amazonaws.com/cdn-origin-etr.akc.org/wp-content/uploads/2023/01/12125307/Chihuahua-sitting-outdoors-in-the-snow-in-a-pink-winter-coat.jpg",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Winter Grooming & Paw Treatment",
+    "providerName": "CozyPets Grooming",
+    "providerEmail": "hello@cozypets.com",
+    "price": 30,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Professional grooming with moisturizing paw balm and winter-safe shampoo to prevent dryness and irritation.",
+    "image": "https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=800&q=80",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Heated Pet Bed Setup",
+    "providerName": "Snuggle Haven",
+    "providerEmail": "contact@snugglehaven.com",
+    "price": 45,
+    "rating": 4.7,
+    "slotsAvailable": 2,
+    "description": "Installation and safety setup of electric heated pet beds to keep pets warm during chilly nights.",
+    "image": "https://images.unsplash.com/photo-1574158622682-e40e69881006?auto=format&fit=crop&w=800&q=80",
+    "category": "Comfort"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Winter Diet Consultation",
+    "providerName": "HappyPaws Nutrition",
+    "providerEmail": "care@happypaws.com",
+    "price": 35,
+    "rating": 4.9,
+    "slotsAvailable": 5,
+    "description": "Personalized winter diet plans focusing on high-energy meals to help your pet maintain healthy weight and warmth.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3OK3Oj6c0gAd_uHQQsvhlUyrG7c0qKRPjfA&s",
+    "category": "Nutrition"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Pet Sweater Knitting Workshop",
+    "providerName": "WoollyTails Studio",
+    "providerEmail": "info@woollytails.com",
+    "price": 20,
+    "rating": 4.6,
+    "slotsAvailable": 6,
+    "description": "Learn how to knit cozy sweaters and scarves for your pets using soft, pet-safe wool materials.",
+    "image": "https://i.etsystatic.com/55926787/r/il/9833ce/6522689813/il_570xN.6522689813_6sqp.jpg",
+    "category": "DIY"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Winter Walking Assistance & Paw Care",
+    "providerName": "FurSteps Outdoor",
+    "providerEmail": "support@fursteps.com",
+    "price": 40,
+    "rating": 4.8,
+    "slotsAvailable": 3,
+    "description": "Guided walks with anti-slip gear, paw wax application, and protective boot fitting to prevent frostbite and dryness.",
+    "image": "https://images.unsplash.com/photo-1517849845537-4d257902454a?auto=format&fit=crop&w=800&q=80",
+    "category": "Outdoor"
+  },
+  {
+    "serviceId": 7,
+    "serviceName": "Winter Health Checkup for Pets",
+    "providerName": "FurLife Vet Clinic",
+    "providerEmail": "appointment@furlifevet.com",
+    "price": 55,
+    "rating": 4.9,
+    "slotsAvailable": 2,
+    "description": "Comprehensive vet examination focusing on joint health, coat condition, and cold-weather immune support.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtvOTa3e0a7cNsWqctNsBBHqCqJ7Ue0I228g&s",
+    "category": "Health"
+  },
+  {
+    "serviceId": 8,
+    "serviceName": "Indoor Enrichment & Warm Play Session",
+    "providerName": "PetJoy Lounge",
+    "providerEmail": "play@petjoy.com",
+    "price": 28,
+    "rating": 4.7,
+    "slotsAvailable": 5,
+    "description": "Fun indoor playtime sessions with heating and safe activities to keep pets active during the cold season.",
+    "image": "https://images.unsplash.com/photo-1543852786-1cf6624b9987?auto=format&fit=crop&w=800&q=80",
+    "category": "Recreation"
+  }
+]
